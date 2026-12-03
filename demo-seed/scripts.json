@@ -1,0 +1,19 @@
+{
+  "TC-HWL-002": {
+    "title": "TC-HWL-002 Chuyển đến thư viện khi đăng nhập bằng tài khoản QA đã cấp",
+    "signature": "{\"REQ\":\"REQ-HWL-002\",\"Priority\":\"P1\",\"Type\":\"smoke\",\"Technique\":\"State transition\",\"Precondition\":\"- [SESSION] Phiên trình duyệt trống tại `/test-login`.\\n- [STATE] Tài khoản QA tương ứng với thông tin đăng nhập đã được cấp.\",\"Data\":\"username=QA_LOGIN_USERNAME; password=QA_LOGIN_PASSWORD\",\"Steps\":\"Nhập `QA_LOGIN_USERNAME` vào ô \\\"Username\\\".\\nNhập `QA_LOGIN_PASSWORD` vào ô \\\"Password\\\".\\nNhấn nút \\\"Đăng nhập\\\".\",\"Expected\":\"URL trình duyệt có cùng origin với trang `/test-login` và có đường dẫn `/library`.\"}",
+    "planVersion": 4,
+    "role": "",
+    "keys": [
+      "QA_LOGIN_USERNAME",
+      "QA_LOGIN_PASSWORD"
+    ]
+  },
+  "TC-HWL-003": {
+    "title": "TC-HWL-003 Hiển thị ô Password khi mở trang đăng nhập với phiên trống",
+    "signature": "{\"REQ\":\"REQ-HWL-003\",\"Priority\":\"P2\",\"Type\":\"regression\",\"Technique\":\"Use case / scenario\",\"Precondition\":\"- [SESSION] Phiên trình duyệt trống.\\n- [ENV] Chức năng đăng nhập QA đã bật.\",\"Data\":\"Không có\",\"Steps\":\"Mở `/test-login`.\",\"Expected\":\"Ô có nhãn \\\"Password\\\" hiển thị.\"}",
+    "planVersion": 4,
+    "role": "",
+    "keys": []
+  }
+}

@@ -1,8 +1,7 @@
-
-# Playwright
-node_modules/
-/test-results/
+/.qa-kit/
+/.env
+/.env.*
+/node_modules/
+/reports/
 /playwright-report/
-/blob-report/
-/playwright/.cache/
-/playwright/.auth/
+/test-results/

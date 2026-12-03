@@ -1,0 +1,58 @@
+{
+  "pages": {
+    "/test-login": {
+      "path": "/test-login",
+      "name": "TestLoginPage",
+      "locators": {
+        "[\"label\",\"Username\",null]": {
+          "name": "usernameLocator",
+          "selector": {
+            "by": "label",
+            "name": "Username"
+          },
+          "actions": [
+            "fill"
+          ]
+        },
+        "[\"label\",\"Password\",null]": {
+          "name": "passwordLocator",
+          "selector": {
+            "by": "label",
+            "name": "Password"
+          },
+          "actions": [
+            "fill"
+          ]
+        },
+        "[\"role\",\"Đăng nhập\",\"button\"]": {
+          "name": "dangNhapLocator",
+          "selector": {
+            "by": "role",
+            "name": "Đăng nhập",
+            "role": "button"
+          },
+          "actions": [
+            "click"
+          ]
+        },
+        "[\"label\",\"Mật khẩu\",null]": {
+          "name": "matKhauLocator",
+          "selector": {
+            "by": "label",
+            "name": "Mật khẩu"
+          },
+          "actions": []
+        }
+      }
+    }
+  },
+  "files": {
+    "src/pages/qa-kit/BasePage.ts": "cbd3c48268eac1525e695e66ab432d97ea5d4edb4ee00a94ef8122e8b025949a",
+    "src/pages/qa-kit/index.ts": "60d343e7f2783daa63b3093ebe6354398af6e0a21e980bc79892e6e43e0d3682",
+    "src/fixtures/qa-kit.ts": "1e8eba007a25406f09ef2d46d13d2c758cca8a0083fb07840025d32dcc35ddd1",
+    "src/utils/qa-kit-test-data.ts": "36e6e6cefe89ba4017e14c54422a88a14e28b3fad69c3ec4643fefbf0dd64b62",
+    "src/pages/qa-kit/TestLoginPage.ts": "77b681a44366bc2fe4e76b5f8dd501d5de105f90be6776cf01d302b7240ff44d",
+    "tests/qa-kit/tc-hwl-002.spec.ts": "541e82742bfc331f3c728a1f549c5c2278c822b545ed49eb9eb670a6afcaf876",
+    "tests/qa-kit/tc-hwl-003.spec.ts": "d9534af880f25a7b1c2e1fc9d4c0bd29545ed7df45ac7edfcba5b365667a230a"
+  }
+}
